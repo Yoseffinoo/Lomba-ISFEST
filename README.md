@@ -6,12 +6,6 @@
 
 Proyek ini dikembangkan untuk kompetisi **INFORMATION SYSTEM FESTIVAL (ISFEST) UMN 2025**. Tujuannya adalah untuk menganalisis pola mobilitas penumpang bus dan membangun sebuah model prediktif untuk memberikan rekomendasi optimalisasi alokasi armada bus.
 
-## 📊 Visualisasi Kunci: Pola Aktivitas Harian
-Salah satu temuan utama kami adalah pola bimodal aktivitas penumpang, dengan puncak pada jam berangkat (06:00) dan pulang kerja (17:00).
-
-*(**Saran:** Sisipkan gambar Grafik 2 dari laporan Anda di sini untuk visualisasi yang kuat)*
-`![Grafik Aktivitas Harian](path/to/your/image.png)`
-
 ---
 
 ## 🎯 Latar Belakang Masalah
